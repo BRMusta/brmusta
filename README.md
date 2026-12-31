@@ -48,8 +48,3 @@ I'm always open to exchanging ideas, contributing to meaningful open-source proj
 ---
 
 _"Building open-source tools and sharing knowledge for a more resilient, sustainable, and accessible future."_
-
-<!---
-BRMusta/BRMusta is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
