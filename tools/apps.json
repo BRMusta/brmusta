@@ -1,0 +1,88 @@
+{
+  "py_init": {
+    "env": "python",
+    "package": ["pip"],
+    "run": "uv pip install --upgrade -r requirements.txt && uv pip list"
+  },
+  "marimo": {
+    "env": "python",
+    "package": ["marimo"],
+    "run": "marimo edit --headless --host $HOST --port $PORT",
+    "path": "~/Documents/GitHub/scale/marimo",
+    "port": 2718
+  },
+  "jupyter_lab": {
+    "env": "python",
+    "package": ["jupyterlab"],
+    "run": "jupyter lab --ip $HOST --port $PORT",
+    "path": "~/Documents/GitHub/scale/jupyter",
+    "port": 8888
+  },
+  "mintlify": {
+    "env": "nodejs",
+    "package": ["mint"],
+    "run": "mint dev --host=$HOST --port=$PORT",
+    "path": "~/Documents/gh/docs",
+    "port": 3000
+  },
+  "nicegui": {
+    "env": "python",
+    "package": ["nicegui"],
+    "run": "python app.py",
+    "path": "~/Documents/GitHub/scale/nicegui",
+    "port": 8080
+  },
+  "streamlit": {
+    "env": "python",
+    "package": ["streamlit", "streamlit-file-browser"],
+    "run": "python -m streamlit run streamlit_app.py --server.address=$HOST --server.port=$PORT",
+    "path": "~/Documents/GitHub/scale/streamlit",
+    "port": 8501
+  },
+  "orange_data_mining": {
+    "env": "python",
+    "package": ["PyQt6", "PyQt6-WebEngine", "orange3"],
+    "run": "python -m Orange.canvas",
+    "path": "~/Documents/GitHub/scale/data_mining"
+  },
+  "npm": {
+    "env": "nodejs",
+    "package": ["npm"],
+    "run": "npm install --global npm && npm list --global"
+  },
+  "http_server": {
+    "env": "nodejs",
+    "package": ["http-server"],
+    "run": "http-server -a $HOST -p $PORT",
+    "path": "~/Documents/GitHub/scale/html",
+    "port": 8080
+  },
+  "n8n": {
+    "env": "nodejs",
+    "package": ["n8n"],
+    "run": "export N8N_HOST=$HOST && export N8N_PORT=$PORT && n8n",
+    "path": "~/Documents/GitHub/scale/n8n",
+    "port": 5678
+  },
+  "md": {
+    "env": "nodejs",
+    "package": ["@doocs/md-cli"],
+    "run": "md-cli port=$PORT",
+    "path": "~/Documents/GitHub/docs",
+    "port": 8899
+  },
+  "slidev": {
+    "env": "nodejs",
+    "package": ["@slidev/cli"],
+    "run": "slidev slides.md --bind $HOST --port $PORT",
+    "path": "~/Documents/GitHub/docs/slides",
+    "port": 3030
+  },
+  "slidev_export": {
+    "env": "nodejs",
+    "package": ["@slidev/cli", "playwright-chromium"],
+    "run": "slidev export slides.md --per-slide --format pptx-editable --output ~/Downloads/slides.pptx --timeout 120000",
+    "path": "~/Documents/GitHub/docs/slides",
+    "port": 3030
+  }
+}

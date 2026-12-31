@@ -1,0 +1,12 @@
+# Development tools
+# -----------------
+pytest    # Python testing support
+pytest-asyncio    # Python async testing support
+
+# App dependencies
+# ----------------
+
+## Data analysis
+numpy
+polars
+pydantic

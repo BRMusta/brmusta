@@ -1,0 +1,155 @@
+// Zed settings
+//
+// For information on how to configure Zed, see the Zed
+// documentation: https://zed.dev/docs/configuring-zed
+//
+// To see all of Zed's default settings without changing your
+// custom settings, run `zed: open default settings` from the
+// command palette (cmd-shift-p / ctrl-shift-p)
+{
+  // --- Appearance ─────────────────────────────────────────────
+  "theme": {
+    "mode": "system",
+    "light": "One Light",
+    "dark": "Ayu Mirage"
+  },
+  "icon_theme": "Material Icon Theme",
+  "ui_font_size": 16,
+  "buffer_font_size": 14,
+  "buffer_font_features": { "calt": true }, // ligatures, if your font has them
+  "cursor_blink": true,
+  "show_whitespaces": "selection",
+  "indent_guides": { "coloring": "indent_aware" },
+  "minimap": { "show": "auto" },
+  "tabs": {
+    "file_icons": true,
+    "git_status": true,
+    "show_diagnostics": "errors"
+  },
+
+  // --- Panels ─────────────────────────────────────────────────
+  "project_panel": { "dock": "left" },
+  "git_panel": { "dock": "left" },
+  "collaboration_panel": { "dock": "left" },
+  "outline_panel": { "dock": "left" },
+
+  // --- Editing ────────────────────────────────────────────────
+  "format_on_save": "on",
+  "autosave": "off",
+  "inlay_hints": { "enabled": true },
+  "git": { "inline_blame": { "enabled": true } },
+  "preview_tabs": { "enabled": true },
+  "restore_on_startup": "last_session",
+
+  // --- Terminal ───────────────────────────────────────────────
+  "terminal": {
+    "font_size": 13,
+    "copy_on_select": true
+  },
+
+  // --- Privacy ────────────────────────────────────────────────
+  "telemetry": {
+    "diagnostics": false,
+    "metrics": false
+  },
+
+  // --- Extensions ─────────────────────────────────────────────
+  "auto_install_extensions": {
+    "html": true,
+    "material-icon-theme": true,
+    "nix": true,
+    "todo-highlight-language-server": true,
+    "toml": true,
+    "xml": true
+  },
+
+  // --- AI ─────────────────────────────────────────────────────
+  "language_models": {
+    "openai_compatible": {
+      "NVIDIA": {
+        "api_url": "https://integrate.api.nvidia.com/v1",
+        "available_models": [
+          {
+            "name": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+            "display_name": "Nemotron 3.5 Super VL 120B",
+            "max_tokens": 1048576,
+            "max_output_tokens": 8192,
+            "capabilities": {
+              "tools": true,
+              "images": true,
+              "parallel_tool_calls": false,
+              "prompt_cache_key": false
+            }
+          },
+          {
+            "name": "nvidia/nemotron-3-ultra-550b-a55b",
+            "display_name": "Nemotron 3 Ultra 550B",
+            "max_tokens": 1048576,
+            "max_output_tokens": 65536,
+            "capabilities": {
+              "tools": true,
+              "images": false,
+              "parallel_tool_calls": false,
+              "prompt_cache_key": false
+            }
+          }
+        ]
+      }
+    }
+  },
+  "agent": {
+    "dock": "right",
+    "default_profile": "ask",
+    "model_parameters": [],
+    "favorite_models": [
+      {
+        "provider": "google",
+        "model": "gemini-4-hydrogen",
+        "enable_thinking": true,
+        "effort": "medium"
+      },
+      {
+        "provider": "NVIDIA",
+        "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+        "enable_thinking": true,
+        "effort": "medium"
+      },
+      {
+        "provider": "NVIDIA",
+        "model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "enable_thinking": true,
+        "effort": "medium"
+      }
+    ],
+    "default_model": {
+      "provider": "NVIDIA",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enable_thinking": true,
+      "effort": "medium"
+    },
+    "inline_assistant_model": {
+      "provider": "NVIDIA",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "enable_thinking": true,
+      "effort": "medium"
+    }
+  },
+  "edit_predictions": {
+    "provider": "open_ai_compatible_api",
+    "open_ai_compatible_api": {
+      "api_url": "https://integrate.api.nvidia.com/v1",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "prompt_format": "qwen",
+      "max_output_tokens": 64,
+      "prediction_debounce": 500
+    },
+    "disabled_globs": [
+      "**/.env*",
+      "**/*.pem",
+      "**/*.key",
+      "**/*.p12",
+      "**/secrets/**",
+      "**/.ssh/**"
+    ]
+  }
+}
